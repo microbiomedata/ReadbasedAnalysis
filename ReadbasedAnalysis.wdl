@@ -1,7 +1,7 @@
 version 1.0
 
 import "ReadbasedAnalysisTasks.wdl" as tasks
-import "https://code.jgi.doe.gov/gaa/jgi_meta/-/raw/main/jgi_meta_wdl_sets/metagenome_singlem/singlem.wdl" as singlem
+import "singlem.wdl" as singlem
 
 workflow ReadbasedAnalysis {
     input {        
